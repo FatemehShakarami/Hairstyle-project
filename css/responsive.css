@@ -1,0 +1,284 @@
+/* Mobile devices – 320px — 480px. */
+
+@media only screen and (max-width: 680px) {
+    .top-menu .left-side,
+    .top-menu .right-side{
+        display: none;
+    }
+    .main-menu .menu-btn {
+        display: block;
+        padding: 20px ;
+        font-size: 25px;
+   }
+   .main-menu ul {
+       display: none;
+   }
+
+   header.banner {
+       padding: 50px;
+   }
+
+   header.banner .left-side {
+    padding: 0 ;
+}
+   header.banner .content{
+    display: flex;
+    flex-direction: column;
+  }
+   header.banner .left-side ,header.banner .right-side  {
+    width: 100%;
+ }
+
+ header.banner .right-side h1 {
+    font-size: 40px;
+    margin-top: 20px;
+ }
+
+ .about {
+     padding: 50px;
+ }
+
+ .about .content{
+    flex-direction: column;
+}
+.about .left-side , .about .right-side {
+    width: 100%;
+    margin: 30px 0;
+}
+
+.about .left-side h1 {
+    font-size: 30px;
+}
+
+.service {
+    padding: 50px;
+}
+
+.service .header h1 {
+    font-size: 30px;
+}
+.service .header h1::after {
+    content: '';
+    width: 120px;
+    height: 12px;
+ 
+}
+
+.service .header p {
+    margin-top: 40px;
+}
+.service .cards {
+ 
+    flex-direction: column;
+}
+
+.service .cards .card {
+    width: 100%;
+    padding: 20px 0 ;
+}
+
+
+.slogan .card {
+    flex-direction: column;
+}
+
+.slogan .card::after , .slogan .card::before{
+  display: none;
+
+}
+.slogan .right-side ,  .slogan .left-side {
+    width: 100%;
+}
+.slogan .left-side div:nth-child(1) {
+    font-size: 25px;
+
+}
+.slogan .left-side div:nth-child(2) {
+    font-size: 20px;
+
+}
+.slogan .left-side div:nth-child(3) {
+    font-size: 25px;
+}
+
+.slider .title {
+    font-size: 30px;
+}
+.slider .title::after {
+    width: 120px;
+    height: 12px;
+ 
+}
+
+.slider .slider-items .content {
+   flex-direction: column;
+}
+
+.slider .slider-items .item:nth-child(2) {
+    display: none;
+}
+
+.contact-us .title {
+    font-size: 30px;
+}
+.contact-us .title::after {
+    content: '';
+    width: 120px;
+    height: 12px;
+
+}
+
+.contact-us .content {
+    flex-direction: column;
+    margin: 30px;
+}
+.contact-us .content .left-side,
+.contact-us .content .right-side {
+    width: 100%;
+    padding: 0;
+}
+.contact-us .content .left-side .form-input {
+    width: 100%;
+    margin: 0;
+}
+
+footer .footer-1 {
+    padding: 20px 30px;
+}
+
+footer .footer-1 .left-side {
+   font-size: 18px;
+   
+}
+
+footer .footer-2 .content {
+    padding: 0 30px;
+}
+footer .footer-2 .content p {
+   font-size: 12px;
+}
+
+footer .footer-3 .content {
+    font-size: 10px;
+
+}
+
+
+}
+
+/* iPads, Tablets – 481px — 768px. */
+@media only screen and (min-width: 681px) and (max-width: 1100px){
+    .top-menu .left-side,
+    .top-menu .right-side{
+        display: none;
+    }
+    .main-menu ul li a {
+      font-size: 14px;
+
+    }
+    .slogan .card::after , .slogan .card::before{
+        display: none;
+      
+      }
+
+      header.banner {
+        padding: 50px 10px  ;
+     }
+   
+     header.banner .left-side ,header.banner .right-side  {
+        width: 49.9%;
+     }
+     header.banner .left-side {
+          padding: 0 20px 0 0 ;
+     }
+     header.banner .right-side h1 , .about .left-side h1 {
+        font-size: 30px;
+    
+     }
+
+     header.banner .right-side h4 ,.about .left-side h4 {
+        font-size: 18px;
+   }
+ 
+   header.banner .right-side p ,.about .left-side p {
+      font-size: 14px;
+ }
+ .about {
+     padding: 30px 20px;
+ }
+ .service {
+    padding: 50px 20px;
+}
+
+.service .header h1 {
+    font-size: 35px;
+}
+.service .header h1::after {
+    content: '';
+    width: 130px;
+    height: 12px;
+
+}
+.service .cards .card p {
+    font-size: 12px;
+}
+.service .cards .card h2 {
+    font-size: 18px;
+}
+
+.slogan {
+    padding: 50px 0;
+}
+
+.slogan .left-side {
+    width: 60%;
+}
+.slogan .right-side {
+    width: 40%;
+}
+
+.slogan .left-side div:nth-child(1) {
+    font-size: 33px;
+
+}
+.slogan .left-side div:nth-child(2) {
+    font-size: 25px;
+
+    
+
+}
+.slogan .left-side div:nth-child(3) {
+    font-size: 33px;
+
+
+}
+.slider .title  ,  .contact-us .title{
+    font-size: 30px;
+}
+.slider .title::after , .contact-us  .title::after  {
+    width: 120px;
+    height: 12px;
+ 
+}
+.contact-us .content {
+    display: flex;
+    margin: 20px 0;
+}
+
+footer .footer-1 {
+    padding: 20px 30px;
+}
+
+footer .footer-1 .left-side {
+   font-size: 25px;
+   
+}
+
+}
+
+@media only screen and (min-width: 1100px) and (max-width: 1600px) {
+    .slogan .card::after , .slogan .card::before{
+        display: none;
+      
+      }
+}
